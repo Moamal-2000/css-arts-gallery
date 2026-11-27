@@ -4,7 +4,7 @@
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(360px, 1fr));
   gap: 26px;
-  margin-bottom: 32px;
+  margin-block: 40px 32px;
 }
 
 @include m.medium {

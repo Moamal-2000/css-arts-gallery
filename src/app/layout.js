@@ -1,5 +1,4 @@
 import "../styles/globals.scss";
-import RootProviders from "./RootProviders";
 
 export const metadata = {
   title: "CSS Art Gallery",
@@ -9,10 +8,8 @@ export const metadata = {
 
 export default function RootLayout({ children }) {
   return (
-    <RootProviders>
-      <html lang="en">
-        <body>{children}</body>
-      </html>
-    </RootProviders>
+    <html lang="en">
+      <body>{children}</body>
+    </html>
   );
 }

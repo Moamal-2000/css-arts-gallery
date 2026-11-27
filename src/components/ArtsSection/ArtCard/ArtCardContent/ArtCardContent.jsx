@@ -1,6 +1,6 @@
 import CodePenIcon from "@/components/Svgs/CodePenIcon";
 import GitHubIcon from "@/components/Svgs/GitHubIcon";
-import { fadeInOnViewMotionProps } from "@/functions/motionConfig";
+import { fadeInOnViewMotionProps } from "@/lib/motionConfig";
 import { motion } from "motion/react";
 import s from "./ArtCardContent.module.scss";
 

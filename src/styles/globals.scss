@@ -31,13 +31,26 @@ body::before {
 }
 
 .container {
-  max-width: 1000px;
+  max-width: 1260px;
   margin: 0 auto;
   padding: 32px;
 }
 
+@media (max-width: 1220px) {
+  .container {
+    max-width: 992px;
+  }
+}
+
+@include m.medium {
+  .container {
+    max-width: 768px;
+  }
+}
+
 @include m.small {
   .container {
+    max-width: 420px;
     padding: 16px;
   }
 }

@@ -1,5 +1,7 @@
 const nextConfig = {
+  productionBrowserSourceMaps: false,
   devIndicators: false,
+  reactCompiler: true,
 
   images: {
     qualities: [75, 50],

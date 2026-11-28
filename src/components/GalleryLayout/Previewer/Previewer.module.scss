@@ -26,6 +26,49 @@
   animation: reveal .3s ease both;
 }
 
+.fullscreenButton {
+  position: absolute;
+  top: 12px;
+  right: 12px;
+  z-index: 1;
+  display: grid;
+  place-items: center;
+  width: 40px;
+  height: 40px;
+  padding: 9px;
+  border: 1px solid rgba(241, 240, 250, .22);
+  border-radius: 6px;
+  color: #f1f0fa;
+  background: rgba(14, 17, 24, .82);
+  cursor: pointer;
+  opacity: 0;
+  pointer-events: none;
+  transform: translateY(-3px);
+  transition: opacity .18s ease, transform .18s ease, background-color .18s ease;
+
+  svg {
+    display: block;
+    width: 100%;
+    height: 100%;
+  }
+
+  &:hover {
+    background: rgba(42, 48, 62, .96);
+  }
+
+  &:focus-visible {
+    outline: 2px solid #f1f0fa;
+    outline-offset: 3px;
+  }
+}
+
+.previewer:hover .fullscreenButton,
+.fullscreenButton:focus-visible {
+  opacity: 1;
+  pointer-events: auto;
+  transform: translateY(0);
+}
+
 .emptyState {
   display: grid;
   place-content: center;
@@ -55,7 +98,9 @@
 }
 
 @media (prefers-reduced-motion: reduce) {
-  .embed {
+  .embed,
+  .fullscreenButton {
     animation: none;
+    transition: none;
   }
 }

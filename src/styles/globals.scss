@@ -43,18 +43,8 @@ body {
   }
 }
 
-.line {
-  border: 0;
-  border-top: 1px solid rgba(241, 240, 250, .3);
-  width: 100%;
-}
-
-.line[data-class=first-line] {
-  margin-top: 70px;
-}
-
 main {
-  margin-bottom: 74px;
+  margin-bottom: 32px;
 }
 
 a {

@@ -1,5 +1,4 @@
-import CodePenIcon from "@/components/Svgs/CodePenIcon";
-import GitHubIcon from "@/components/Svgs/GitHubIcon";
+import Svg from "@/components/Shared/Svg";
 import { fadeInOnViewMotionProps } from "@/lib/motionConfig";
 import { motion } from "motion/react";
 import s from "./ArtCardContent.module.scss";
@@ -41,7 +40,7 @@ const ArtCardContent = ({ data: { title, description, urlData }, index }) => {
           viewport={{ once: true }}
           transition={{ duration: 0.3, delay: index * 0.05 + 0.3 }}
         >
-          {isGithubUrl ? <GitHubIcon /> : <CodePenIcon />}
+          <Svg name={isGithubUrl ? "github" : "codepen"} />
           View on {urlData.type}
         </motion.a>
       </div>

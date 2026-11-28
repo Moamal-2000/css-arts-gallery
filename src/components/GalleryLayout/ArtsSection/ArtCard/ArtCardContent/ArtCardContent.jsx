@@ -14,7 +14,7 @@ const ArtCardContent = ({ data: { title, description, urlData }, index }) => {
         {...fadeInOnViewMotionProps({
           visibilityThreshold: 0,
           initialY: 5,
-          delay: index * 0.05 + 0.3,
+          delay: index * 0.05 + 0.1,
         })}
       >
         {title}
@@ -24,7 +24,7 @@ const ArtCardContent = ({ data: { title, description, urlData }, index }) => {
         {...fadeInOnViewMotionProps({
           visibilityThreshold: 0,
           initialY: 5,
-          delay: index * 0.05 + 0.4,
+          delay: index * 0.05 + 0.2,
         })}
       >
         {description}
@@ -39,7 +39,7 @@ const ArtCardContent = ({ data: { title, description, urlData }, index }) => {
           initial={{ opacity: 0 }}
           whileInView={{ opacity: 1 }}
           viewport={{ once: true }}
-          transition={{ duration: 0.4, delay: index * 0.05 + 0.5 }}
+          transition={{ duration: 0.3, delay: index * 0.05 + 0.3 }}
         >
           {isGithubUrl ? <GitHubIcon /> : <CodePenIcon />}
           View on {urlData.type}

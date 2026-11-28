@@ -1,6 +1,12 @@
 const nextConfig = {
   devIndicators: false,
 
+  images: {
+    qualities: [75, 50],
+    formats: ["image/avif", "image/webp"],
+    unoptimized: false,
+  },
+
   async redirects() {
     return [
       {

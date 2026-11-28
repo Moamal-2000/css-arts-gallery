@@ -1,8 +1,8 @@
 "use client";
 
 import { useState } from "react";
-import ArtsSection from "../ArtsSection/ArtsSection";
-import Previewer from "../Previewer/Previewer";
+import ArtsSection from "./ArtsSection/ArtsSection";
+import Previewer from "./Previewer/Previewer";
 import s from "./GalleryLayout.module.scss";
 
 const GalleryLayout = () => {

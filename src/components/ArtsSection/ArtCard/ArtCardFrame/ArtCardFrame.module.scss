@@ -1,6 +1,7 @@
 @use "@/styles/mixins" as m;
 
 .frame {
+  border: 0;
   background: #fafafa;
   border-radius: 12px 12px 0 0;
   margin-bottom: 16px;
@@ -8,6 +9,7 @@
   @include m.center-x-y;
   overflow: hidden;
   clip-path: polygon(100% 0, 100% 84%, 78% 100%, 0 100%, 0 0);
+  cursor: pointer;
   filter: brightness(.9);
   transition:
     filter .2s ease,

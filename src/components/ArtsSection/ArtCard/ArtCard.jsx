@@ -6,7 +6,7 @@ import s from "./ArtCard.module.scss";
 import ArtCardContent from "./ArtCardContent/ArtCardContent";
 import ArtCardFrame from "./ArtCardFrame/ArtCardFrame";
 
-const ArtCard = ({ data, index }) => {
+const ArtCard = ({ data, index, onSelectArt }) => {
   return (
     <motion.article
       className={s.artCard}
@@ -15,7 +15,7 @@ const ArtCard = ({ data, index }) => {
         delay: index * 0.05,
       })}
     >
-      <ArtCardFrame data={data} index={index} />
+      <ArtCardFrame data={data} index={index} onSelectArt={onSelectArt} />
       <ArtCardContent data={data} index={index} />
     </motion.article>
   );

@@ -19,21 +19,9 @@ body {
 }
 
 .container {
-  max-width: 1260px;
+  max-width: 1360px;
   margin: 0 auto;
   padding: 32px;
-}
-
-@media (max-width: 1220px) {
-  .container {
-    max-width: 992px;
-  }
-}
-
-@include m.medium {
-  .container {
-    max-width: 768px;
-  }
 }
 
 @include m.small {

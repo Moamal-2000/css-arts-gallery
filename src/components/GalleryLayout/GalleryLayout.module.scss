@@ -1,0 +1,31 @@
+@use "@/styles/mixins" as m;
+
+.galleryLayout {
+  display: grid;
+  grid-template-columns: minmax(0, 1.15fr) .5fr;
+  align-items: start;
+  gap: 32px;
+  position: relative;
+  top: -30px;
+}
+
+.previewColumn {
+  position: sticky;
+  top: 112px;
+  align-self: start;
+}
+
+.artworksColumn {
+  min-width: 0;
+}
+
+@include m.large {
+  .galleryLayout {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 28px;
+  }
+
+  .previewColumn {
+    position: static;
+  }
+}

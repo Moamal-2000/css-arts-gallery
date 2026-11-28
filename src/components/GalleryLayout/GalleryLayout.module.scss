@@ -15,10 +15,6 @@
   align-self: start;
 }
 
-.artworksColumn {
-  min-width: 0;
-}
-
 @include m.large {
   .galleryLayout {
     grid-template-columns: minmax(0, 1fr);

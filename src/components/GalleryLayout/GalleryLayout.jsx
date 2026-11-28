@@ -2,8 +2,8 @@
 
 import { useState } from "react";
 import ArtsSection from "./ArtsSection/ArtsSection";
-import Previewer from "./Previewer/Previewer";
 import s from "./GalleryLayout.module.scss";
+import Previewer from "./Previewer/Previewer";
 
 const GalleryLayout = () => {
   const [selectedArt, setSelectedArt] = useState(null);
@@ -15,9 +15,7 @@ const GalleryLayout = () => {
           <Previewer art={selectedArt} />
         </div>
 
-        <div className={s.artworksColumn}>
-          <ArtsSection onSelectArt={setSelectedArt} />
-        </div>
+        <ArtsSection onSelectArt={setSelectedArt} />
       </div>
     </div>
   );

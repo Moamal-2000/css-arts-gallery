@@ -1,19 +1,9 @@
-import { useEffect, useRef, useState } from "react";
+import Svg from "@/components/Shared/Svg";
+import { useRef } from "react";
 import s from "./Previewer.module.scss";
 
 const Previewer = ({ art }) => {
-  const [isFullscreen, setIsFullscreen] = useState(false);
   const previewRef = useRef(null);
-
-  useEffect(() => {
-    const handleFullscreenChange = () => {
-      setIsFullscreen(document.fullscreenElement === previewRef.current);
-    };
-
-    document.addEventListener("fullscreenchange", handleFullscreenChange);
-    return () =>
-      document.removeEventListener("fullscreenchange", handleFullscreenChange);
-  }, []);
 
   function toggleFullscreen() {
     if (document.fullscreenElement === previewRef.current) {
@@ -50,36 +40,10 @@ const Previewer = ({ art }) => {
         type="button"
         className={s.fullscreenButton}
         onClick={toggleFullscreen}
-        aria-label={
-          isFullscreen ? "Exit fullscreen preview" : "Enter fullscreen preview"
-        }
-        title={isFullscreen ? "Exit fullscreen" : "Enter fullscreen"}
+        aria-label="Enter fullscreen preview"
+        title="Enter fullscreen"
       >
-        {isFullscreen ? (
-          <svg
-            aria-hidden="true"
-            viewBox="0 0 24 24"
-            fill="none"
-            stroke="currentColor"
-            strokeWidth="1.8"
-            strokeLinecap="round"
-            strokeLinejoin="round"
-          >
-            <path d="M8 3v5H3M16 3v5h5M8 21v-5H3m13 5v-5h5" />
-          </svg>
-        ) : (
-          <svg
-            aria-hidden="true"
-            viewBox="0 0 24 24"
-            fill="none"
-            stroke="currentColor"
-            strokeWidth="1.8"
-            strokeLinecap="round"
-            strokeLinejoin="round"
-          >
-            <path d="M8 3H3v5m13-5h5v5M3 16v5h5m13-5v5h-5" />
-          </svg>
-        )}
+        <Svg name="fullscreen" />
       </button>
     </section>
   );

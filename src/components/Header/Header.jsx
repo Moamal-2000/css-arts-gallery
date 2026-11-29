@@ -20,7 +20,7 @@ const Header = () => {
             <p className={s.description}>
               Creative artwork made with pure CSS, crafted and curated by{" "}
               <a
-                href="https://www.linkedin.com/in/moamal-alaa"
+                href="https://moamalalaa.com"
                 target="_blank"
                 rel="noreferrer"
               >

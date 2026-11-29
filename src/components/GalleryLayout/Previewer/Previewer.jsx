@@ -4,6 +4,7 @@ import s from "./Previewer.module.scss";
 
 const Previewer = ({ art }) => {
   const previewRef = useRef(null);
+  const isCodpen = art?.urlData?.url?.includes("codepen");
 
   function toggleFullscreen() {
     if (document.fullscreenElement === previewRef.current) {
@@ -38,7 +39,7 @@ const Previewer = ({ art }) => {
       />
       <button
         type="button"
-        className={s.fullscreenButton}
+        className={`${s.fullscreenButton} ${isCodpen ? s.codepen : ""}`}
         onClick={toggleFullscreen}
         aria-label="Enter fullscreen preview"
         title="Enter fullscreen"

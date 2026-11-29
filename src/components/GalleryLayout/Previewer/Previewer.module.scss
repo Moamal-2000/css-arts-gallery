@@ -28,8 +28,8 @@
 
 .fullscreenButton {
   position: absolute;
-  top: 12px;
-  right: 12px;
+  top: 32px;
+  right: 28px;
   z-index: 1;
   display: grid;
   place-items: center;
@@ -45,6 +45,10 @@
   pointer-events: none;
   transform: translateY(-3px);
   transition: opacity .18s ease, transform .18s ease, background-color .18s ease;
+
+  &.codepen {
+    top: 82px;
+  }
 
   svg {
     display: block;
